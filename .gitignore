@@ -1,0 +1,17 @@
+venv/
+env/
+ENV/
+.env
+.venv
+
+upload.log
+credentials.csv
+*.pem
+
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
+
+.gitconfig
